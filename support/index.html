@@ -70,11 +70,9 @@
       <h2>Contact Theme Support</h2>
       <p class="lead" style="margin:0.6rem 0 1.4rem;">Provide your store URL and a clear description of the section or behavior. Average response time is under 24 business hours (maximum 48 business hours).</p>
 
-      <form class="form-grid" id="supportForm" action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" id="web3formsKey" value="REPLACE_WITH_WEB3FORMS_KEY">
-        <input type="hidden" name="subject" value="New Calyx Theme Support Ticket — Gridmark">
-        <input type="hidden" name="from_name" value="Gridmark Support Portal">
-        <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
+      <form class="form-grid" id="supportForm" action="https://formspree.io/f/xkjbvzwo" method="POST">
+        <input type="hidden" name="_subject" value="New Calyx Theme Support Ticket — Gridmark">
+        <input type="text" name="_gotcha" style="display:none;" tabindex="-1" autocomplete="off">
 
         <div class="form-row">
           <label>
@@ -163,13 +161,14 @@
             headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
             body: JSON.stringify(payload)
           });
-          var data = await res.json();
-          if (res.ok && data.success) {
+          var data = await res.json().catch(function () { return {}; });
+          if (res.ok) {
             status.className = 'status-msg is-ok';
             status.textContent = 'Ticket received. Our team at Gridmark will respond to ' + payload.email + ' within 1 business day.';
             form.reset();
           } else {
-            throw new Error((data && data.message) || 'Unable to submit ticket.');
+            var errText = (data && Array.isArray(data.errors) && data.errors.map(function (item) { return item.message; }).join(', ')) || (data && data.error) || 'Unable to submit ticket.';
+            throw new Error(errText);
           }
         } catch (err) {
           status.className = 'status-msg is-err';
