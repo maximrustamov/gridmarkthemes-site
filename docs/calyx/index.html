@@ -64,8 +64,8 @@
         <ol class="steps">
           <li><strong>Open the Theme Editor:</strong> In your Shopify Admin go to <em>Online Store &rarr; Themes</em>, find <strong>Calyx</strong>, and click <strong>Customize</strong>.</li>
           <li><strong>Set your brand logo or wordmark:</strong> Click <strong>Header</strong> in the left sidebar. Upload a PNG/SVG in <code>Logo image</code> (and adjust <code>Logo width</code>) or type your brand name into <code>Custom wordmark text</code> for an instant typographic header.</li>
-          <li><strong>Assign menus:</strong> In <strong>Header</strong> select your navigation under <code>Menu</code> (supports up to 3 levels of nested links). In <strong>Footer</strong> assign <code>First link column</code> and <code>Second link column</code>.</li>
-          <li><strong>Configure the Cart drawer:</strong> Select <strong>Cart drawer</strong> inside the Header section group (or Theme settings &rarr; Cart) to toggle <code>Show order note</code>, set your free-shipping bar threshold in cents (for example, <code>7500</code> for $75), and choose an <code>Upsell collection</code>.</li>
+          <li><strong>Assign menus:</strong> In <strong>Header</strong> select your navigation under <code>Main menu</code> (supports up to 3 levels of nested links) and choose <code>Customer account menu</code> for the native <code>&lt;shopify-account&gt;</code> sheet. In <strong>Footer</strong> assign <code>First footer menu</code> and <code>Second footer menu</code>.</li>
+          <li><strong>Configure the Cart drawer:</strong> Select <strong>Cart drawer</strong> (or <em>Theme settings &rarr; Cart and shipping</em>) to toggle <code>Show order note</code>, set your free-shipping bar threshold in store currency (for example, <code>75</code> for $75), and choose an <code>Upsell collection</code>.</li>
           <li><strong>Enable native collection filters:</strong> Install Shopify's free <strong>Search &amp; Discovery</strong> app from the Shopify App Store and configure your filter attributes (Availability, Price, Product type, or custom metafields such as Skin Type).</li>
         </ol>
         <div class="figure-grid">
@@ -82,16 +82,16 @@
 
       <section id="presets" data-searchable>
         <span class="eyebrow">02 · Visual Identity</span>
-        <h2>Presets &amp; Color Schemes</h2>
-        <p>Calyx includes two Theme Store presets and 4 WCAG AA-compliant <code>Color scheme</code> definitions under <em>Theme settings &rarr; Colors</em>. Every section lets you choose a <code>Color scheme</code> independently so adjacent sections alternate smoothly.</p>
+        <h2>Preset &amp; Color Schemes</h2>
+        <p>Calyx ships with the signature <strong>Calyx</strong> editorial preset and 4 WCAG AA-compliant <code>Color scheme</code> definitions under <em>Theme settings &rarr; Color schemes</em>. Every section lets you choose a <code>Color scheme</code> independently so adjacent sections alternate smoothly.</p>
         <div class="grid-2">
           <div class="card">
-            <h3>Botanica (Default)</h3>
+            <h3>Calyx (Default Preset)</h3>
             <p>Warm parchment (<code>#F7F4EF</code>), limestone surface (<code>#EFEAE1</code>), deep cypress (<code>#263A2E</code>), and terracotta accent (<code>#8C5A3C</code>) paired with <strong>Newsreader</strong> serif headings and <strong>Inter</strong> body copy.</p>
           </div>
           <div class="card">
-            <h3>Clinical</h3>
-            <p>Alabaster white (<code>#FAFBFB</code>), laboratory slate ink (<code>#111312</code>), and muted sage (<code>#3B5249</code>) paired with <strong>DM Sans</strong> headings, <strong>Inter</strong> body copy, and tabular numerals for clinical data.</p>
+            <h3>4 Alternating Color Schemes</h3>
+            <p>Includes <strong>Scheme 1</strong> (parchment), <strong>Scheme 2</strong> (limestone surface), <strong>Scheme 3</strong> (deep cypress with warm sand accents), and <strong>Scheme 4</strong> (obsidian charcoal) maintaining ≥ 4.5:1 body text contrast.</p>
           </div>
         </div>
       </section>
@@ -105,8 +105,8 @@
             <p>Supports single message or up to 5 rotating <code>Announcement message</code> blocks with auto-rotate speed controls, manual prev/next arrows, and <code>Color scheme</code>.</p>
           </div>
           <div class="card card--light">
-            <h3>Header, Mega Menu &amp; Predictive Search</h3>
-            <p>Settings: <code>Custom wordmark text</code>, <code>Logo image</code>, <code>Logo width</code>, <code>Menu</code> (3-level dropdowns), <code>Sticky header behavior</code> (Always / Show on scroll up / None), and <code>Enable transparent header on home page</code>. Add <code>Mega menu promo card</code> blocks to display visual cards inside dropdowns.</p>
+            <h3>Header, Account &amp; Predictive Search</h3>
+            <p>Settings: <code>Custom wordmark text</code>, <code>Logo image</code>, <code>Logo width</code>, <code>Main menu</code> (3-level dropdowns), <code>Customer account menu</code> (native <code>&lt;shopify-account&gt;</code> on desktop and mobile), <code>Sticky header behavior</code> (Always / Show on scroll up / Not sticky), and <code>Enable transparent header on home page</code>. Add <code>Mega menu promo card</code> blocks to display visual cards inside dropdowns.</p>
           </div>
           <div class="card card--light">
             <h3>Footer, Socials &amp; Follow on Shop</h3>
@@ -309,7 +309,7 @@
           </details>
           <details class="faq" data-searchable>
             <summary>How do I build a 3-level dropdown navigation menu?</summary>
-            <p>In Shopify Admin go to <em>Content &rarr; Menus</em> (or <em>Online Store &rarr; Navigation</em>), open your main menu, and nest items up to 3 levels deep by dragging them under a parent item. Select that menu under <strong>Header &rarr; Menu</strong>.</p>
+            <p>In Shopify Admin go to <em>Content &rarr; Menus</em> (or <em>Online Store &rarr; Navigation</em>), open your main menu, and nest items up to 3 levels deep by dragging them under a parent item. Select that menu under <strong>Header &rarr; Main menu</strong>.</p>
           </details>
           <details class="faq" data-searchable>
             <summary>Where do I add third-party review, loyalty, or bundle app widgets?</summary>
@@ -330,7 +330,7 @@
           <h3>v1.0.0 — Initial Theme Store Release</h3>
           <ul>
             <li>Complete Shopify Online Store 2.0 architecture with 20 templates and nested Theme Blocks (<code>heading</code>, <code>text</code>, <code>button</code>, <code>group</code>, <code>spacer</code>).</li>
-            <li>Two curated presets: <strong>Botanica</strong> and <strong>Clinical</strong>, with 4 WCAG AA color schemes.</li>
+            <li>Signature <strong>Calyx</strong> preset with 4 WCAG AA color schemes, native <code>&lt;shopify-account&gt;</code> header support, faceted collection and search filtering, and 10 Online Store 2.0 Theme Blocks.</li>
             <li>Signature skincare conversion sections: <strong>Routine builder (AM/PM)</strong>, <strong>Before / After clinical</strong>, <strong>Ingredient spotlight</strong>, <strong>Editorial split</strong>, <strong>Comparison table</strong>, <strong>Verified reviews</strong>, and <strong>Press mentions</strong>.</li>
             <li>Slide-over <strong>Cart drawer</strong> with free-shipping progress bar, <strong>Quick View</strong> variant drawer, <strong>Predictive search</strong>, native swatches, subscriptions, and Storefront Filtering.</li>
           </ul>
