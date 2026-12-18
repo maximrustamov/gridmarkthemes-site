@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Merchant Theme Support | Gridmark</title>
+  <meta name="description" content="Official merchant support contact form, response SLA, and support scope for the Calyx Shopify theme by Gridmark.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to support form</a>
+  <header>
+    <div class="container nav">
+      <a href="/" class="brand">GRIDMARK <small>Merchant Support</small></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/">Studio</a>
+        <a href="/docs/calyx/">Calyx Docs</a>
+        <a href="/docs/calyx/#faq">FAQ</a>
+        <a href="/support/" aria-current="page">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="container">
+      <span class="eyebrow">Gridmark Merchant Support</span>
+      <h1>Direct support from the team that built Calyx.</h1>
+      <p class="lead">Need help configuring a section, troubleshooting a theme bug, or matching a preset layout? Submit a support request below. We respond within <strong>1 business day</strong> (Monday–Friday, 09:00–18:00 UTC+3).</p>
+      <div class="actions">
+        <a href="#ticket" class="btn">Submit a support ticket</a>
+        <a href="/docs/calyx/#faq" class="btn btn--ghost">Check FAQ first</a>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" class="container" style="padding: 3.2rem 0 5rem;">
+    <section style="padding-bottom:3rem;margin-bottom:3rem;border-bottom:1px solid var(--border);">
+      <span class="eyebrow">Support Policy &amp; Scope</span>
+      <h2>What theme support covers</h2>
+      <div class="grid-2">
+        <div class="card card--light">
+          <h3>Included with your Calyx license</h3>
+          <ul>
+            <li>Fixing bugs or defects in the original, unmodified Calyx theme code.</li>
+            <li>Answering questions about built-in Theme Editor settings, sections, and blocks.</li>
+            <li>Helping you configure presets, native swatches, filters, and subscriptions as documented.</li>
+            <li>Pre-purchase technical questions before buying Calyx on the Shopify Theme Store.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Outside standard theme support</h3>
+          <ul>
+            <li>Custom Liquid, CSS, or JavaScript modifications, or issues caused by edited theme code.</li>
+            <li>Bugs, styling overrides, or checkout conflicts introduced by third-party Shopify apps.</li>
+            <li>Bespoke storefront design, branding, or custom feature development (never bundled into the theme price).</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="callout">
+        <strong>Granting Collaborator Access (if needed):</strong> For store-specific troubleshooting, our team may send a Shopify Collaborator Request to inspect your theme settings safely. To speed up resolution, you can optionally include your 4-digit <em>Collaborator Request Code</em> (found in Shopify Admin under <em>Settings &rarr; Users and permissions</em>) in the message below—never share your account password.
+      </div>
+    </section>
+
+    <section id="ticket" style="border-bottom:0;margin-bottom:0;padding-bottom:0;">
+      <span class="eyebrow">Submit a Request</span>
+      <h2>Contact Theme Support</h2>
+      <p class="lead" style="margin:0.6rem 0 1.4rem;">Provide your store URL and a clear description of the section or behavior. Average response time is under 24 business hours (maximum 48 business hours).</p>
+
+      <form class="form-grid" id="supportForm" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" id="web3formsKey" value="REPLACE_WITH_WEB3FORMS_KEY">
+        <input type="hidden" name="subject" value="New Calyx Theme Support Ticket — Gridmark">
+        <input type="hidden" name="from_name" value="Gridmark Support Portal">
+        <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" autocomplete="off">
+
+        <div class="form-row">
+          <label>
+            Your name
+            <input type="text" name="name" required autocomplete="name" placeholder="Alex Morgan">
+          </label>
+          <label>
+            Work email
+            <input type="email" name="email" required autocomplete="email" placeholder="alex@yourbrand.com">
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            Shopify store URL
+            <input type="text" name="store_url" required placeholder="your-brand.myshopify.com">
+            <small>Include your .myshopify.com or live storefront domain</small>
+          </label>
+          <label>
+            Theme &amp; version
+            <input type="text" name="theme_version" required value="Calyx v1.0.0">
+            <small>Found in Theme Editor &rarr; Theme settings</small>
+          </label>
+        </div>
+
+        <div class="form-row">
+          <label>
+            Topic
+            <select name="topic" required>
+              <option value="Theme setup &amp; configuration">Theme setup &amp; configuration</option>
+              <option value="Bug report (unmodified theme)">Bug report (unmodified theme)</option>
+              <option value="Preset &amp; demo layout question">Preset &amp; demo layout question</option>
+              <option value="Pre-purchase question">Pre-purchase question</option>
+            </select>
+          </label>
+          <label>
+            Device affected (optional)
+            <select name="device">
+              <option value="Both desktop &amp; mobile">Both desktop &amp; mobile</option>
+              <option value="Mobile (iOS / Android)">Mobile (iOS / Android)</option>
+              <option value="Desktop browser">Desktop browser</option>
+              <option value="Theme Editor / Admin">Theme Editor / Admin</option>
+            </select>
+          </label>
+        </div>
+
+        <label>
+          How can we help?
+          <textarea name="message" rows="6" required placeholder="Describe the section, page URL, steps to reproduce, and any screenshot link (e.g., Loom or CloudApp)..."></textarea>
+        </label>
+
+        <div>
+          <button type="submit" class="btn" id="submitBtn">Submit support ticket</button>
+        </div>
+
+        <div class="status-msg" id="supportStatus" role="status" aria-live="polite"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container foot-row">
+      <span>&copy; 2026 Gridmark Studio. Support hours: Mon–Fri, 09:00–18:00 (UTC+3).</span>
+      <span><a href="/docs/calyx/">Calyx Docs</a> &middot; Direct email: <a href="mailto:support@gridmarkthemes.com">support@gridmarkthemes.com</a></span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var form = document.getElementById('supportForm');
+      var status = document.getElementById('supportStatus');
+      var btn = document.getElementById('submitBtn');
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        status.className = 'status-msg';
+        status.textContent = '';
+        btn.disabled = true;
+        btn.textContent = 'Sending request...';
+
+        try {
+          var formData = new FormData(form);
+          var payload = Object.fromEntries(formData.entries());
+          var res = await fetch(form.action, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+            body: JSON.stringify(payload)
+          });
+          var data = await res.json();
+          if (res.ok && data.success) {
+            status.className = 'status-msg is-ok';
+            status.textContent = 'Ticket received. Our team at Gridmark will respond to ' + payload.email + ' within 1 business day.';
+            form.reset();
+          } else {
+            throw new Error((data && data.message) || 'Unable to submit ticket.');
+          }
+        } catch (err) {
+          status.className = 'status-msg is-err';
+          status.textContent = 'We could not send the form right now (' + err.message + '). Please email support@gridmarkthemes.com directly with your .myshopify.com URL.';
+        } finally {
+          btn.disabled = false;
+          btn.textContent = 'Submit support ticket';
+        }
+      });
+    })();
+  </script>
+</body>
+</html>

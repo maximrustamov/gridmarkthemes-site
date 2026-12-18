@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Calyx Theme Documentation (v1.0.0) | Gridmark</title>
+  <meta name="description" content="Complete merchant setup guide, section reference, FAQ, troubleshooting, and changelog for the Calyx Shopify Online Store 2.0 theme by Gridmark.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to documentation</a>
+  <header>
+    <div class="container nav">
+      <a href="/" class="brand">CALYX <small>by Gridmark</small></a>
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="/">Studio</a>
+        <a href="/docs/calyx/" aria-current="page">Documentation</a>
+        <a href="/docs/calyx/#sections">Sections</a>
+        <a href="/docs/calyx/#faq">FAQ</a>
+        <a href="/support/">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="container">
+      <span class="eyebrow">Calyx Theme Documentation · Version 1.0.0</span>
+      <h1>Quiet science, clear merchant setup.</h1>
+      <p class="lead">Everything you need to configure Calyx in the Shopify Theme Editor: presets, color schemes, every section and block setting, native swatches, subscriptions, troubleshooting, and updates.</p>
+      <div class="actions">
+        <a href="#quickstart" class="btn">Start 5-minute setup</a>
+        <a href="/support/" class="btn btn--ghost">Get theme support</a>
+      </div>
+      <div class="search-wrap">
+        <label for="docSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);">Search documentation</label>
+        <input type="search" id="docSearch" class="search-input" placeholder="Search sections, settings, swatches, filters, FAQ..." autocomplete="off">
+        <div id="searchCount" class="search-count" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container layout">
+    <aside class="sidebar" aria-label="On this page">
+      <nav>
+        <a href="#quickstart">1. Quick Start</a>
+        <a href="#presets">2. Presets &amp; Color Schemes</a>
+        <a href="#header-footer">3. Header, Navigation &amp; Footer</a>
+        <a href="#sections">4. All Sections &amp; Settings</a>
+        <a href="#commerce">5. Product Page, Cart &amp; Filters</a>
+        <a href="#performance">6. Performance &amp; Accessibility</a>
+        <a href="#faq">7. FAQ &amp; Troubleshooting</a>
+        <a href="#updates">8. Updating &amp; Changelog</a>
+        <a href="/support/">9. Contact Support &rarr;</a>
+      </nav>
+    </aside>
+
+    <main id="main">
+      <section id="quickstart" data-searchable>
+        <span class="eyebrow">01 · Getting Started</span>
+        <h2>Quick Start (5 minutes)</h2>
+        <ol class="steps">
+          <li><strong>Open the Theme Editor:</strong> In your Shopify Admin go to <em>Online Store &rarr; Themes</em>, find <strong>Calyx</strong>, and click <strong>Customize</strong>.</li>
+          <li><strong>Set your brand logo or wordmark:</strong> Click <strong>Header</strong> in the left sidebar. Upload a PNG/SVG in <code>Logo image</code> (and adjust <code>Logo width</code>) or type your brand name into <code>Custom wordmark text</code> for an instant typographic header.</li>
+          <li><strong>Assign menus:</strong> In <strong>Header</strong> select your navigation under <code>Menu</code> (supports up to 3 levels of nested links). In <strong>Footer</strong> assign <code>First link column</code> and <code>Second link column</code>.</li>
+          <li><strong>Configure the Cart drawer:</strong> Select <strong>Cart drawer</strong> inside the Header section group (or Theme settings &rarr; Cart) to toggle <code>Show order note</code>, set your free-shipping bar threshold in cents (for example, <code>7500</code> for $75), and choose an <code>Upsell collection</code>.</li>
+          <li><strong>Enable native collection filters:</strong> Install Shopify's free <strong>Search &amp; Discovery</strong> app from the Shopify App Store and configure your filter attributes (Availability, Price, Product type, or custom metafields such as Skin Type).</li>
+        </ol>
+        <div class="figure-grid">
+          <figure>
+            <img src="/assets/calyx-hero.jpg" alt="Calyx Editorial Hero and Header layout" width="1440" height="810" loading="lazy">
+            <figcaption><strong>Homepage Header &amp; Editorial Hero:</strong> Announcement bar, centered wordmark, utility icons, and LCP-optimized split hero.</figcaption>
+          </figure>
+          <figure>
+            <img src="/assets/calyx-cart-drawer.jpg" alt="Calyx slide-over Cart drawer with free shipping progress bar" width="1440" height="810" loading="lazy">
+            <figcaption><strong>Cart drawer:</strong> Live free-shipping progress bar, quantity stepper, order note, and instant subtotal updates.</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section id="presets" data-searchable>
+        <span class="eyebrow">02 · Visual Identity</span>
+        <h2>Presets &amp; Color Schemes</h2>
+        <p>Calyx includes two Theme Store presets and 4 WCAG AA-compliant <code>Color scheme</code> definitions under <em>Theme settings &rarr; Colors</em>. Every section lets you choose a <code>Color scheme</code> independently so adjacent sections alternate smoothly.</p>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Botanica (Default)</h3>
+            <p>Warm parchment (<code>#F7F4EF</code>), limestone surface (<code>#EFEAE1</code>), deep cypress (<code>#263A2E</code>), and terracotta accent (<code>#8C5A3C</code>) paired with <strong>Newsreader</strong> serif headings and <strong>Inter</strong> body copy.</p>
+          </div>
+          <div class="card">
+            <h3>Clinical</h3>
+            <p>Alabaster white (<code>#FAFBFB</code>), laboratory slate ink (<code>#111312</code>), and muted sage (<code>#3B5249</code>) paired with <strong>DM Sans</strong> headings, <strong>Inter</strong> body copy, and tabular numerals for clinical data.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="header-footer" data-searchable>
+        <span class="eyebrow">03 · Storefront Shell</span>
+        <h2>Header, Announcement Bar &amp; Footer</h2>
+        <div class="grid-2">
+          <div class="card card--light">
+            <h3>Announcement bar</h3>
+            <p>Settings: <code>Announcement text</code>, <code>Link</code>, and <code>Color scheme</code>. Use for complimentary shipping thresholds or clinical study callouts.</p>
+          </div>
+          <div class="card card--light">
+            <h3>Header &amp; Predictive search</h3>
+            <p>Settings: <code>Custom wordmark text</code>, <code>Logo image</code>, <code>Logo width</code>, <code>Menu</code>, and <code>Color scheme</code>. Clicking the search icon opens the built-in <strong>Predictive search</strong> drawer powered by Shopify's <code>/search/suggest</code> API.</p>
+          </div>
+          <div class="card card--light">
+            <h3>Footer &amp; Localization</h3>
+            <p>Settings: <code>Show newsletter signup</code>, <code>Newsletter heading</code>, <code>Newsletter description</code>, <code>First link column</code>, <code>Second link column</code>, <code>Enable country/region selector</code>, <code>Enable language selector</code>, and <code>Show store policy links</code>.</p>
+          </div>
+          <div class="card card--light">
+            <h3>Store Policy Links</h3>
+            <p>Policy links appear automatically once configured in Shopify Admin under <em>Settings &rarr; Policies</em> (Privacy, Refund, Shipping, and Terms of Service).</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sections" data-searchable>
+        <span class="eyebrow">04 · Complete Section Reference</span>
+        <h2>Merchandising Sections &amp; Theme Blocks</h2>
+        <p>Every section label below matches the exact name shown when you click <strong>Add section</strong> in the Shopify Theme Editor.</p>
+
+        <div class="figure-grid">
+          <figure>
+            <img src="/assets/calyx-before-after.jpg" alt="Before / After clinical slider section with study metrics" width="1440" height="810" loading="lazy">
+            <figcaption><strong>Before / After clinical:</strong> Smooth range-slider comparison paired with up to 3 <code>Clinical metric</code> blocks.</figcaption>
+          </figure>
+          <figure>
+            <img src="/assets/calyx-routine-builder.jpg" alt="AM / PM Routine builder section with multi-item bundle add" width="1440" height="810" loading="lazy">
+            <figcaption><strong>Routine builder (AM/PM):</strong> Morning/Evening filter tabs, individual step checkboxes, and live total calculation.</figcaption>
+          </figure>
+        </div>
+
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Theme Editor Section</th>
+                <th>Key Settings &amp; Blocks</th>
+                <th>Best Practice</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr data-searchable>
+                <td><strong>Editorial Hero</strong></td>
+                <td><code>Eyebrow</code>, <code>Heading</code>, <code>Description</code>, <code>Primary button label</code>, <code>Primary button link</code>, <code>Secondary link label</code>, <code>Hero image</code></td>
+                <td>Place first on the homepage; automatically applies <code>fetchpriority="high"</code> for fast LCP.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Clinical metrics bar</strong></td>
+                <td>Blocks: <code>Metric</code> (value + caption)</td>
+                <td>Display 3–4 short clinical numbers (such as trial size, pH level, or hydration gain).</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Featured collection</strong></td>
+                <td><code>Collection</code>, <code>Products to show</code>, <code>Desktop columns</code>, <code>Show vendor</code>, <code>Enable quick add button</code>, <code>Show view all link</code></td>
+                <td>Cards automatically crossfade to the product's second image on hover.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Before / After clinical</strong></td>
+                <td><code>Before image</code>, <code>Before label</code>, <code>After image</code>, <code>After label</code>, <code>Study footnote</code>; Blocks: <code>Clinical metric</code></td>
+                <td>Upload two identically framed photos with matching aspect ratio so the wipe line aligns cleanly.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Ingredient spotlight</strong></td>
+                <td><code>Eyebrow</code>, <code>Heading</code>, <code>Supporting note</code>; Blocks: <code>Active ingredient</code></td>
+                <td>Publish active percentages, INCI names, mechanisms, and link directly to the hero SKU.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Routine builder (AM/PM)</strong></td>
+                <td><code>Heading</code>, <code>Add button label</code>; Blocks: <code>Routine step</code> (step label, AM/PM/Both tag, linked product)</td>
+                <td>Select 3–4 complementary products; shoppers filter AM/PM and add checked items in one click.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Editorial split</strong></td>
+                <td><code>Desktop media position</code>, <code>Editorial image</code>, <code>Heading</code>, <code>Body text</code>, <code>Button label</code>; Blocks: <code>Highlight point</code></td>
+                <td>Ideal for formulation standards, cold-process sourcing, or sustainability storytelling.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Comparison table</strong></td>
+                <td><code>Criteria column heading</code>, <code>Your brand heading</code>, <code>Comparison heading</code>; Blocks: <code>Comparison row</code></td>
+                <td>Compare clean standards against conventional formulas using crisp checkmarks or short labels.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Verified reviews</strong></td>
+                <td><code>Heading</code>, <code>Rating summary</code>; Blocks: <code>Review</code> (quote, author, skin profile, linked product)</td>
+                <td>Pairs skin-profile context with verified buyer quotes and product links.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Press mentions</strong></td>
+                <td><code>Eyebrow</code>; Blocks: <code>Publication quote</code></td>
+                <td>Interactive publication switcher displaying editorial quotes without heavy carousel JS.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Rich editorial (Blocks)</strong></td>
+                <td><code>Content alignment</code>, <code>Maximum content width</code>; Nested Theme Blocks: <code>Heading</code>, <code>Text</code>, <code>Button</code>, <code>Group</code>, <code>Spacer</code>, plus <code>@app</code></td>
+                <td>Flexible modular canvas built on Shopify's native Theme Blocks specification.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>FAQ accordion</strong></td>
+                <td><code>Open first question by default</code>; Blocks: <code>Question</code></td>
+                <td>Uses native HTML <code>&lt;details&gt;</code> elements so accordions remain accessible even without JavaScript.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Featured product</strong></td>
+                <td><code>Product</code>; Blocks: <code>Vendor</code>, <code>Title</code>, <code>Price</code>, <code>Text</code>, <code>Buy buttons</code>, <code>Custom Liquid</code>, <code>@app</code></td>
+                <td>Spotlight a single flagship SKU or launch bundle directly on the homepage or landing pages.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Related products</strong></td>
+                <td><code>Heading</code>, <code>Products to show</code></td>
+                <td>Uses Shopify's native Product Recommendations API on product templates.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Contact form</strong></td>
+                <td><code>Heading</code>, <code>Color scheme</code></td>
+                <td>Uses Shopify's native <code>{% form 'contact' %}</code> with built-in validation and spam protection; usable on any page.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Custom Liquid</strong></td>
+                <td><code>Custom Liquid</code>, <code>Color scheme</code></td>
+                <td>Insert custom Liquid snippets or third-party embeds cleanly inside any JSON template.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="commerce" data-searchable>
+        <span class="eyebrow">05 · Conversion Core</span>
+        <h2>Product Page, Cart Drawer &amp; Collection Filters</h2>
+        <div class="grid-2">
+          <div class="card">
+            <h3>Product information (14 Reorderable Blocks)</h3>
+            <p>Settings: <code>Desktop gallery layout</code>, <code>Show breadcrumbs</code>, <code>Enable sticky mobile add-to-bag bar</code>. Reorder, hide, or add blocks: <code>Vendor</code>, <code>Title</code>, <code>Subtitle</code> (reads <code>descriptors.subtitle</code> metafield), <code>Price</code>, <code>Clinical metrics strip</code>, <code>Variant picker</code>, <code>Subscriptions</code>, <code>Quantity selector</code>, <code>Buy buttons</code>, <code>Description</code>, <code>Collapsible row</code>, <code>Custom Liquid</code>, <code>Share</code>, and <code>@app</code>.</p>
+          </div>
+          <div class="card">
+            <h3>Native Swatches, Subscriptions &amp; Shop Pay</h3>
+            <p>Color/finish swatches render automatically from Shopify's native category metafield swatches (<code>option_value.swatch</code>). Selling plans from any Shopify Subscriptions app appear in the <code>Subscriptions</code> block. Shop Pay Installments render via <code>form | payment_terms</code> inside <code>Buy buttons</code>.</p>
+          </div>
+          <div class="card">
+            <h3>Quick View &amp; Cart Drawer</h3>
+            <p>On collection grids and Featured collection sections, enabling <code>Enable quick add button</code> lets single-variant items add straight to the Cart drawer and opens a slide-over <strong>Quick View</strong> variant selector for multi-variant products.</p>
+          </div>
+          <div class="card">
+            <h3>Product grid (Collections)</h3>
+            <p>Settings: <code>Products per page</code>, <code>Desktop columns</code>, <code>Enable native filtering</code>, <code>Enable sorting</code>, <code>Show vendor</code>, <code>Enable quick add button</code>. Filters update via Section Rendering API with removable active filter chips and mobile filter drawer.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="performance" data-searchable>
+        <span class="eyebrow">06 · Engineering Standards</span>
+        <h2>Performance, Native Motion &amp; Accessibility</h2>
+        <ul class="clean">
+          <li><strong>Lightweight Zero-Framework Assets:</strong> Total storefront payload is <strong>12.2 KB gzipped JavaScript</strong> (6 modular vanilla ES files) and <strong>20.3 KB gzipped CSS</strong>. No jQuery, React, or heavy slider libraries.</li>
+          <li><strong>GPU-Composited Native Motion:</strong> Scroll reveals (single shared <code>IntersectionObserver</code>), CSS View Transitions (<code>@view-transition</code>), and hover image crossfades animate only <code>transform</code> and <code>opacity</code>, and disable automatically under <code>prefers-reduced-motion</code>.</li>
+          <li><strong>WCAG AA &amp; Progressive Enhancement:</strong> Verified 100/100 Lighthouse Accessibility with visible keyboard focus states, <code>inert</code> background drawers, semantic landmarks, and native no-JS fallbacks for navigation, filters, accordions, and add-to-cart forms.</li>
+        </ul>
+      </section>
+
+      <section id="faq" data-searchable>
+        <span class="eyebrow">07 · FAQ &amp; Troubleshooting</span>
+        <h2>Frequently Asked Questions</h2>
+        <div class="faq-list">
+          <details class="faq" data-searchable>
+            <summary>Why aren't filters showing on my Collection page?</summary>
+            <p>First verify that <strong>Product grid &rarr; Enable native filtering</strong> is checked in the Theme Editor. Next, install Shopify's free <strong>Search &amp; Discovery</strong> app, open <em>Filters</em> inside the app, and add at least one filter (such as Availability, Price, or a product metafield). Shopify hides filters on collections with more than 5,000 products.</p>
+          </details>
+          <details class="faq" data-searchable>
+            <summary>How do I display the product subtitle under the title?</summary>
+            <p>In Shopify Admin go to <em>Settings &rarr; Custom data &rarr; Products</em> and confirm the standard definition <code>descriptors.subtitle</code> exists (single-line text). Enter a short subtitle on each product, and make sure the <code>Subtitle</code> block is enabled inside <strong>Product information</strong>.</p>
+          </details>
+          <details class="faq" data-searchable>
+            <summary>How do I enable Subscriptions ("Subscribe &amp; Save") on product pages?</summary>
+            <p>Install any Shopify Subscriptions app (such as Shopify Subscriptions, Recharge, or Skio) and attach a selling plan group to your products. Calyx's native <code>Subscriptions</code> block inside <strong>Product information</strong> detects <code>product.selling_plan_groups</code> automatically without extra code.</p>
+          </details>
+          <details class="faq" data-searchable>
+            <summary>How do I set up color or shade swatches?</summary>
+            <p>Calyx uses Shopify's native visual swatches. Assign a Shopify Product Category to your product, add a color or shade option linked to a category metafield, and pick colors or swatch images in Shopify Admin. They render automatically in the <code>Variant picker</code> block.</p>
+          </details>
+          <details class="faq" data-searchable>
+            <summary>What image sizes and ratios work best in Calyx?</summary>
+            <p><strong>Hero images:</strong> 2000 &times; 1400 px (landscape or 4:3). <strong>Product cards:</strong> 1200 &times; 1500 px (4:5 portrait) with a second texture or lifestyle photo for the hover crossfade. <strong>Before / After slider:</strong> two identically sized images (for example 1400 &times; 1050 px) shot from the same distance so facial features align across the wipe line.</p>
+          </details>
+          <details class="faq" data-searchable>
+            <summary>How do I build a 3-level dropdown navigation menu?</summary>
+            <p>In Shopify Admin go to <em>Content &rarr; Menus</em> (or <em>Online Store &rarr; Navigation</em>), open your main menu, and nest items up to 3 levels deep by dragging them under a parent item. Select that menu under <strong>Header &rarr; Menu</strong>.</p>
+          </details>
+          <details class="faq" data-searchable>
+            <summary>Where do I add third-party review, loyalty, or bundle app widgets?</summary>
+            <p>Add an <strong>App block</strong> directly inside <strong>Product information</strong>, <strong>Featured product</strong>, or <strong>Rich editorial (Blocks)</strong> via <em>Add block &rarr; Apps</em>, or add an app section at the template level. Avoid editing core Liquid files so automatic theme updates stay intact.</p>
+          </details>
+          <details class="faq" data-searchable>
+            <summary>The Routine Builder total or button isn't adding an item — why?</summary>
+            <p>Confirm that every <code>Routine step</code> block has an active, published product assigned with at least one in-stock variant. Draft or sold-out products cannot be added to the cart by Shopify.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="updates" data-searchable>
+        <span class="eyebrow">08 · Maintenance</span>
+        <h2>Updating Calyx &amp; Changelog</h2>
+        <p>When a new version of Calyx is released in the Shopify Theme Store, Shopify shows an update notification under <em>Online Store &rarr; Themes</em>. Click <strong>Add to theme library</strong> to install the updated version as an unpublished copy—Shopify automatically carries over your Theme Editor settings, sections, and JSON templates (custom code edits to Liquid/CSS/JS are not transferred automatically). Preview the updated copy thoroughly before publishing.</p>
+        <div class="card" style="margin-top:1.25rem;">
+          <h3>v1.0.0 — Initial Theme Store Release</h3>
+          <ul>
+            <li>Complete Shopify Online Store 2.0 architecture with 20 templates and nested Theme Blocks (<code>heading</code>, <code>text</code>, <code>button</code>, <code>group</code>, <code>spacer</code>).</li>
+            <li>Two curated presets: <strong>Botanica</strong> and <strong>Clinical</strong>, with 4 WCAG AA color schemes.</li>
+            <li>Signature skincare conversion sections: <strong>Routine builder (AM/PM)</strong>, <strong>Before / After clinical</strong>, <strong>Ingredient spotlight</strong>, <strong>Editorial split</strong>, <strong>Comparison table</strong>, <strong>Verified reviews</strong>, and <strong>Press mentions</strong>.</li>
+            <li>Slide-over <strong>Cart drawer</strong> with free-shipping progress bar, <strong>Quick View</strong> variant drawer, <strong>Predictive search</strong>, native swatches, subscriptions, and Storefront Filtering.</li>
+          </ul>
+        </div>
+        <div class="callout">
+          <strong>Still have a question?</strong> Reach our theme engineering team via the <a href="/support/"><strong>Merchant Support Form</strong></a>. We reply within 1 business day.
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="container foot-row">
+      <span>&copy; 2026 Gridmark Studio. Calyx Shopify Theme Documentation (v1.0.0).</span>
+      <span><a href="/">Studio</a> &middot; <a href="/support/">Merchant Support</a> &middot; support@gridmarkthemes.com</span>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var input = document.getElementById('docSearch');
+      var countEl = document.getElementById('searchCount');
+      var sections = Array.from(document.querySelectorAll('main > section[data-searchable]'));
+      var rows = Array.from(document.querySelectorAll('tbody tr[data-searchable]'));
+      var faqs = Array.from(document.querySelectorAll('details.faq[data-searchable]'));
+
+      input.addEventListener('input', function () {
+        var q = input.value.trim().toLowerCase();
+        if (!q) {
+          sections.forEach(function (el) { el.classList.remove('is-hidden'); });
+          rows.forEach(function (el) { el.classList.remove('is-hidden'); });
+          faqs.forEach(function (el) { el.classList.remove('is-hidden'); el.open = false; });
+          countEl.textContent = '';
+          return;
+        }
+        var matches = 0;
+        sections.forEach(function (sec) {
+          var hit = sec.textContent.toLowerCase().indexOf(q) !== -1;
+          sec.classList.toggle('is-hidden', !hit);
+          if (hit) matches++;
+        });
+        rows.forEach(function (row) {
+          row.classList.toggle('is-hidden', row.textContent.toLowerCase().indexOf(q) === -1);
+        });
+        faqs.forEach(function (faq) {
+          var hit = faq.textContent.toLowerCase().indexOf(q) !== -1;
+          faq.classList.toggle('is-hidden', !hit);
+          if (hit) faq.open = true;
+        });
+        countEl.textContent = matches ? ('Showing ' + matches + ' matching section(s)') : 'No matches found. Try another keyword or contact support.';
+      });
+    })();
+  </script>
+</body>
+</html>
