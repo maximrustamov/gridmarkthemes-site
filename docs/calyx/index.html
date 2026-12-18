@@ -102,15 +102,15 @@
         <div class="grid-2">
           <div class="card card--light">
             <h3>Announcement bar</h3>
-            <p>Settings: <code>Announcement text</code>, <code>Link</code>, and <code>Color scheme</code>. Use for complimentary shipping thresholds or clinical study callouts.</p>
+            <p>Supports single message or up to 5 rotating <code>Announcement message</code> blocks with auto-rotate speed controls, manual prev/next arrows, and <code>Color scheme</code>.</p>
           </div>
           <div class="card card--light">
-            <h3>Header &amp; Predictive search</h3>
-            <p>Settings: <code>Custom wordmark text</code>, <code>Logo image</code>, <code>Logo width</code>, <code>Menu</code>, and <code>Color scheme</code>. Clicking the search icon opens the built-in <strong>Predictive search</strong> drawer powered by Shopify's <code>/search/suggest</code> API.</p>
+            <h3>Header, Mega Menu &amp; Predictive Search</h3>
+            <p>Settings: <code>Custom wordmark text</code>, <code>Logo image</code>, <code>Logo width</code>, <code>Menu</code> (3-level dropdowns), <code>Sticky header behavior</code> (Always / Show on scroll up / None), and <code>Enable transparent header on home page</code>. Add <code>Mega menu promo card</code> blocks to display visual cards inside dropdowns.</p>
           </div>
           <div class="card card--light">
-            <h3>Footer &amp; Localization</h3>
-            <p>Settings: <code>Show newsletter signup</code>, <code>Newsletter heading</code>, <code>Newsletter description</code>, <code>First link column</code>, <code>Second link column</code>, <code>Enable country/region selector</code>, <code>Enable language selector</code>, and <code>Show store policy links</code>.</p>
+            <h3>Footer, Socials &amp; Follow on Shop</h3>
+            <p>Settings: <code>Show newsletter signup</code>, two link columns, <code>Show social media icons</code> (links configured under <em>Theme settings &rarr; Social media</em>), <code>Enable Follow on Shop</code>, <code>Enable country/region selector</code>, <code>Enable language selector</code>, payment icons, and automatic policy links.</p>
           </div>
           <div class="card card--light">
             <h3>Store Policy Links</h3>
@@ -147,8 +147,23 @@
             <tbody>
               <tr data-searchable>
                 <td><strong>Editorial Hero</strong></td>
-                <td><code>Eyebrow</code>, <code>Heading</code>, <code>Description</code>, <code>Primary button label</code>, <code>Primary button link</code>, <code>Secondary link label</code>, <code>Hero image</code></td>
-                <td>Place first on the homepage; automatically applies <code>fetchpriority="high"</code> for fast LCP.</td>
+                <td><code>Eyebrow</code>, <code>Heading</code>, <code>Description</code>, <code>Primary button</code>, <code>Secondary link</code>, <code>Hero image</code>, <code>Hero video (optional)</code></td>
+                <td>Place first on the homepage; applies <code>fetchpriority="high"</code> for LCP and supports muted looping video with play/pause control.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Scrolling marquee</strong></td>
+                <td><code>Loop duration</code>; Blocks: <code>Statement</code> (text + optional link)</td>
+                <td>Zero-JS GPU-composited marquee that pauses on hover/focus and stops cleanly under reduced motion.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Shoppable video reels</strong></td>
+                <td><code>Desktop columns</code> (2–4), <code>Autoplay</code>; Blocks: <code>Video reel</code> (Shopify video or poster, caption, product)</td>
+                <td>Vertical 9:14 texture reels with play/mute controls and one-click Add to Bag or Quick View.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Shop the look</strong></td>
+                <td><code>Editorial scene image</code>; Blocks: <code>Product hotspot</code> (product, label, X/Y coordinates)</td>
+                <td>Interactive numbered pins on one lifestyle scene synchronized with a live product card and index list.</td>
               </tr>
               <tr data-searchable>
                 <td><strong>Clinical metrics bar</strong></td>
@@ -157,8 +172,8 @@
               </tr>
               <tr data-searchable>
                 <td><strong>Featured collection</strong></td>
-                <td><code>Collection</code>, <code>Products to show</code>, <code>Desktop columns</code>, <code>Show vendor</code>, <code>Enable quick add button</code>, <code>Show view all link</code></td>
-                <td>Cards automatically crossfade to the product's second image on hover.</td>
+                <td><code>Collection</code>, <code>Products to show</code>, <code>Desktop columns</code>, <code>Enable quick add</code>; Optional blocks: <code>Collection tab</code></td>
+                <td>Add up to 5 <code>Collection tab</code> blocks for instant tabbed merchandising; swatch dots switch card imagery inline.</td>
               </tr>
               <tr data-searchable>
                 <td><strong>Before / After clinical</strong></td>
@@ -196,9 +211,14 @@
                 <td>Interactive publication switcher displaying editorial quotes without heavy carousel JS.</td>
               </tr>
               <tr data-searchable>
-                <td><strong>Rich editorial (Blocks)</strong></td>
-                <td><code>Content alignment</code>, <code>Maximum content width</code>; Nested Theme Blocks: <code>Heading</code>, <code>Text</code>, <code>Button</code>, <code>Group</code>, <code>Spacer</code>, plus <code>@app</code></td>
-                <td>Flexible modular canvas built on Shopify's native Theme Blocks specification.</td>
+                <td><strong>Rich editorial &amp; Flexible blocks grid</strong></td>
+                <td><code>Columns</code>, <code>Gap</code>, <code>Alignment</code>; 10 Nested Theme Blocks: <code>Eyebrow</code>, <code>Heading</code>, <code>Text</code>, <code>Button</code>, <code>Media</code>, <code>Clinical figure</code>, <code>Icon highlight</code>, <code>Divider</code>, <code>Group</code>, <code>Spacer</code>, plus <code>@app</code></td>
+                <td>Modular Horizon-ready layout canvases built on Shopify's native Theme Blocks specification.</td>
+              </tr>
+              <tr data-searchable>
+                <td><strong>Promo &amp; newsletter pop-up</strong></td>
+                <td>In Footer group: <code>Enable pop-up</code>, <code>Delay</code>, <code>Frequency days</code>, <code>Side image</code>, <code>Newsletter form</code></td>
+                <td>Native <code>&lt;dialog&gt;</code> modal with cooldown cap and automatic live preview when selected in the Theme Editor.</td>
               </tr>
               <tr data-searchable>
                 <td><strong>FAQ accordion</strong></td>
@@ -235,20 +255,20 @@
         <h2>Product Page, Cart Drawer &amp; Collection Filters</h2>
         <div class="grid-2">
           <div class="card">
-            <h3>Product information (14 Reorderable Blocks)</h3>
-            <p>Settings: <code>Desktop gallery layout</code>, <code>Show breadcrumbs</code>, <code>Enable sticky mobile add-to-bag bar</code>. Reorder, hide, or add blocks: <code>Vendor</code>, <code>Title</code>, <code>Subtitle</code> (reads <code>descriptors.subtitle</code> metafield), <code>Price</code>, <code>Clinical metrics strip</code>, <code>Variant picker</code>, <code>Subscriptions</code>, <code>Quantity selector</code>, <code>Buy buttons</code>, <code>Description</code>, <code>Collapsible row</code>, <code>Custom Liquid</code>, <code>Share</code>, and <code>@app</code>.</p>
+            <h3>Product information (18 Reorderable Blocks)</h3>
+            <p>Settings: <code>Desktop gallery layout</code>, <code>Show breadcrumbs</code>, <code>Enable sticky mobile add-to-bag bar</code>. Reorder, hide, or add blocks: <code>Vendor</code>, <code>Title</code>, <code>Subtitle</code>, <code>Price</code>, <code>Inventory status</code>, <code>Clinical metrics strip</code>, <code>Variant picker</code>, <code>Subscriptions</code>, <code>Quantity selector</code>, <code>Buy buttons</code> (with <strong>Gift card recipient form</strong>), <code>Trust highlights</code>, <code>Guide pop-up</code>, <code>Description</code>, <code>Collapsible row</code>, <code>Complementary products</code>, <code>Custom Liquid</code>, <code>Share</code>, and <code>@app</code>.</p>
           </div>
           <div class="card">
             <h3>Native Swatches, Subscriptions &amp; Shop Pay</h3>
-            <p>Color/finish swatches render automatically from Shopify's native category metafield swatches (<code>option_value.swatch</code>). Selling plans from any Shopify Subscriptions app appear in the <code>Subscriptions</code> block. Shop Pay Installments render via <code>form | payment_terms</code> inside <code>Buy buttons</code>.</p>
+            <p>Color/finish swatches render from Shopify's native category metafields (<code>option_value.swatch</code>) on PDPs, inline on product cards (switching card photography on click), and inside collection facet filters. Selling plans, Shop Pay Installments, and Gift Card Recipient fields work natively.</p>
           </div>
           <div class="card">
             <h3>Quick View &amp; Cart Drawer</h3>
-            <p>On collection grids and Featured collection sections, enabling <code>Enable quick add button</code> lets single-variant items add straight to the Cart drawer and opens a slide-over <strong>Quick View</strong> variant selector for multi-variant products.</p>
+            <p>Enabling <code>Enable quick add button</code> adds single-variant items straight to the Cart drawer and opens <strong>Quick View</strong> for multi-variant products. Both the Cart drawer and Cart page display line-level and order-level automatic discounts, order notes, free-shipping progress, and upsells.</p>
           </div>
           <div class="card">
             <h3>Product grid (Collections)</h3>
-            <p>Settings: <code>Products per page</code>, <code>Desktop columns</code>, <code>Enable native filtering</code>, <code>Enable sorting</code>, <code>Show vendor</code>, <code>Enable quick add button</code>. Filters update via Section Rendering API with removable active filter chips and mobile filter drawer.</p>
+            <p>Settings: <code>Products per page</code>, <code>Desktop columns</code>, <code>Grid density switcher (2/3/4)</code>, <code>Pagination style</code> (Numbered pages or AJAX <strong>Load more</strong>), <code>Enable native filtering</code> (with visual swatch dots), <code>Enable sorting</code>, and <code>Enable quick add button</code>.</p>
           </div>
         </div>
       </section>
