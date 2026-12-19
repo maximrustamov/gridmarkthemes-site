@@ -70,9 +70,12 @@
       <h2>Contact Theme Support</h2>
       <p class="lead" style="margin:0.6rem 0 1.4rem;">Provide your store URL and a clear description of the section or behavior. Average response time is under 24 business hours (maximum 48 business hours).</p>
 
-      <form class="form-grid" id="supportForm" action="https://formspree.io/f/xkjbvzwo" method="POST">
-        <input type="hidden" name="_subject" value="New Calyx Theme Support Ticket — Gridmark">
-        <input type="text" name="_gotcha" style="display:none;" tabindex="-1" autocomplete="off">
+      <form class="form-grid" id="supportForm" name="calyx-support" method="POST" action="/support/" enctype="multipart/form-data" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="calyx-support">
+        <input type="hidden" name="ticket_id" id="ticketIdField" value="">
+        <p class="is-hidden">
+          <label>Do not fill this out if you are human: <input name="bot-field" tabindex="-1" autocomplete="off"></label>
+        </p>
 
         <div class="form-row">
           <label>
@@ -121,7 +124,13 @@
 
         <label>
           How can we help?
-          <textarea name="message" rows="6" required placeholder="Describe the section, page URL, steps to reproduce, and any screenshot link (e.g., Loom or CloudApp)..."></textarea>
+          <textarea name="message" rows="6" required placeholder="Describe the section, page URL, steps to reproduce, and any collaborator code if applicable..."></textarea>
+        </label>
+
+        <label>
+          Screenshot or recording (optional)
+          <input type="file" name="attachment" id="supportAttachment" accept="image/png,image/jpeg,image/webp,image/gif,application/pdf,.zip,.mp4">
+          <small id="attachmentHint">PNG, JPG, WebP, GIF, PDF, MP4, or ZIP up to 8 MB.</small>
         </label>
 
         <div>
@@ -145,30 +154,60 @@
       var form = document.getElementById('supportForm');
       var status = document.getElementById('supportStatus');
       var btn = document.getElementById('submitBtn');
+      var fileInput = document.getElementById('supportAttachment');
+      var fileHint = document.getElementById('attachmentHint');
+      var ticketField = document.getElementById('ticketIdField');
+      var MAX_BYTES = 8 * 1024 * 1024;
+
+      if (fileInput) {
+        fileInput.addEventListener('change', function () {
+          var file = fileInput.files && fileInput.files[0];
+          if (!file) {
+            fileHint.textContent = 'PNG, JPG, WebP, GIF, PDF, MP4, or ZIP up to 8 MB.';
+            return;
+          }
+          var mb = (file.size / (1024 * 1024)).toFixed(2);
+          if (file.size > MAX_BYTES) {
+            fileHint.textContent = 'File exceeds 8 MB (' + mb + ' MB). Please upload a smaller screenshot or paste a Loom link in your message.';
+            fileInput.value = '';
+          } else {
+            fileHint.textContent = 'Attached: ' + file.name + ' (' + mb + ' MB)';
+          }
+        });
+      }
 
       form.addEventListener('submit', async function (e) {
         e.preventDefault();
         status.className = 'status-msg';
         status.textContent = '';
+
+        var file = fileInput && fileInput.files && fileInput.files[0];
+        if (file && file.size > MAX_BYTES) {
+          status.className = 'status-msg is-err';
+          status.textContent = 'Attachment exceeds the 8 MB limit. Please choose a smaller file or include a link.';
+          return;
+        }
+
+        var ticketId = 'GM-' + new Date().toISOString().slice(0, 10).replace(/-/g, '') + '-' + Math.random().toString(36).slice(2, 6).toUpperCase();
+        if (ticketField) ticketField.value = ticketId;
+
         btn.disabled = true;
         btn.textContent = 'Sending request...';
 
         try {
           var formData = new FormData(form);
-          var payload = Object.fromEntries(formData.entries());
-          var res = await fetch(form.action, {
+          var email = (formData.get('email') || '').toString().trim();
+          var res = await fetch('/support/', {
             method: 'POST',
-            headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-            body: JSON.stringify(payload)
+            body: formData
           });
-          var data = await res.json().catch(function () { return {}; });
           if (res.ok) {
             status.className = 'status-msg is-ok';
-            status.textContent = 'Ticket received. Our team at Gridmark will respond to ' + payload.email + ' within 1 business day.';
+            status.textContent = 'Ticket ' + ticketId + ' received. Our team at Gridmark will reply to ' + email + ' within 1 business day (Mon–Fri, 09:00–18:00 UTC+3).';
             form.reset();
+            if (fileHint) fileHint.textContent = 'PNG, JPG, WebP, GIF, PDF, MP4, or ZIP up to 8 MB.';
           } else {
-            var errText = (data && Array.isArray(data.errors) && data.errors.map(function (item) { return item.message; }).join(', ')) || (data && data.error) || 'Unable to submit ticket.';
-            throw new Error(errText);
+            throw new Error('HTTP ' + res.status);
           }
         } catch (err) {
           status.className = 'status-msg is-err';
